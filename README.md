@@ -5,13 +5,13 @@
 ## Скриншоты
 
 <p align="center">
+  <img src="screenshots/title.png" alt="Титульный экран «Освобождение»" width="300">
   <img src="screenshots/tactics.png" alt="Тактическая карта и меню действий" width="300">
-  <img src="screenshots/field.png" alt="Сражение на карте и сюжетный диалог" width="300">
 </p>
 
 <p align="center">
+  <img src="screenshots/field.png" alt="Сражение на карте и сюжетный диалог" width="300">
   <img src="screenshots/battle.png" alt="Анимация боя и характеристики атаки" width="300">
-  <img src="screenshots/title.png" alt="Титульный экран «Освобождение»" width="300">
 </p>
 
 ## Чем выделяется порт
