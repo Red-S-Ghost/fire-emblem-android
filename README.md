@@ -5,7 +5,6 @@
 ## Скриншоты
 
 <p align="center">
-  <img src="screenshots/dialogue.png" alt="Сюжетный диалог на тактической карте" width="300">
   <img src="screenshots/tactics.png" alt="Тактическая карта и меню действий" width="300">
 </p>
 
